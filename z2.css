@@ -1,0 +1,116 @@
+/* Базовые настройки */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+/* Применение Flexbox к основным блочным элементам */
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.header-section {
+    display: flex;
+    justify-content: space-between; /* Заголовок слева, картинка справа */
+    align-items: center;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Оформление заголовка документа */
+h1 {
+    color: #2c3e50;
+    font-size: 24px;
+    margin: 0;
+}
+
+/* Оформление динамической картинки */
+#dynamic-img {
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+
+/* Плавающий блок */
+.floating-box {
+    float: right;
+    width: 250px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.floating-box img {
+    width: 100%;
+    display: block;
+}
+
+/* Подпись к фото (шрифт без засечек, курсив, 80%, без внешних отступов) */
+.caption {
+    font-family: sans-serif;
+    font-style: italic;
+    font-size: 80%;
+    margin: 0;
+    text-align: center;
+    background-color: #eee;
+    padding: 5px;
+}
+
+/* Скрытый блок (фон, рамка, отступы по бокам 10px) */
+#hidden-info {
+    display: none; /* Скрыт по умолчанию */
+    background-color: #eeeeff;
+    border: 1px solid blue;
+    padding: 15px 10px; /* 10px по бокам */
+    margin-top: 20px;
+    clear: both; /* Чтобы избежать наложения флоатов */
+}
+
+/* Интерактивный текст */
+#trigger-text {
+    color: #2980b9;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#trigger-text:hover {
+    color: #1abc9c;
+}
+
+/* Оформление вопроса в форме (жирный текст) */
+.question-text {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.footer-section {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #ccc;
+    clear: both;
+}
+
+/* Адаптивность при изменении размера окна браузера */
+@media (max-width: 600px) {
+    .header-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .floating-box {
+        float: none; /* Отключаем обтекание на мобильных */
+        width: 100%;
+        margin-left: 0;
+    }
+}
